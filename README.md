@@ -38,3 +38,7 @@ package.json        # script para recompilar o Tailwind
 npm install
 npm run build
 ```
+
+## Autor
+
+Arthur Hirotani - RM576411
