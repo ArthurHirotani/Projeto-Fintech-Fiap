@@ -1,0 +1,18 @@
+/* Fonte do Tailwind CSS. Gere o arquivo final com: npm run build
+   Saída: css/tailwind.css (já incluído no repositório, não precisa de internet) */
+@import "tailwindcss";
+@source "../index.html";
+
+/* Identidade visual MoneyNote (cores usadas como classes do Tailwind: bg-brand, text-income...) */
+@theme {
+  --color-brand: #2563b8;
+  --color-brand-light: #5b9be0;
+  --color-brand-soft: #1b2a3d;
+  --color-page: #111111;
+  --color-panel: #1a1a1a;
+  --color-line: #2c2c2c;
+  --color-muted: #a3a3a3;
+  --color-income: #22a447;
+  --color-expense: #e04848;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}

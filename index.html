@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MoneyNote - visão geral das suas finanças: saldo, receitas, despesas, gastos por categoria e metas.">
+  <title>MoneyNote | Visão geral</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <!-- Tailwind CSS compilado localmente (funciona sem internet) -->
+  <link rel="stylesheet" href="css/tailwind.css">
+  <!-- Estilos próprios do MoneyNote -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen bg-page font-sans text-neutral-100 antialiased">
+
+  <div class="flex min-h-screen">
+
+    <!-- ===== Menu lateral (tablet/desktop) ===== -->
+    <aside class="sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-line bg-panel px-4 py-6 md:flex">
+      <a href="#" class="mb-8 flex items-center gap-2 px-2">
+        <img src="img/logo.svg" alt="" class="h-8 w-8">
+        <span class="text-xl font-bold text-brand-light">MoneyNote</span>
+      </a>
+
+      <nav class="flex flex-1 flex-col gap-1" aria-label="Menu principal">
+        <a href="#" class="nav-link nav-link--active" aria-current="page">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>
+          Visão geral
+        </a>
+        <a href="#" class="nav-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h13l-3-3M17 17H4l3 3"/></svg>
+          Transações
+        </a>
+        <a href="#" class="nav-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+          Metas
+        </a>
+        <a href="#" class="nav-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg>
+          Investimentos
+        </a>
+      </nav>
+
+      <a href="#" class="nav-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+        Configurações
+      </a>
+    </aside>
+
+    <div class="flex min-w-0 flex-1 flex-col">
+
+      <!-- ===== Cabeçalho (celular) ===== -->
+      <header class="sticky top-0 z-20 flex items-center justify-between border-b border-line bg-panel/95 px-4 py-3 backdrop-blur md:hidden">
+        <a href="#" class="flex items-center gap-2">
+          <img src="img/logo.svg" alt="" class="h-7 w-7">
+          <span class="text-lg font-bold text-brand-light">MoneyNote</span>
+        </a>
+        <span class="flex h-9 w-9 items-center justify-center rounded-full bg-brand text-sm font-semibold" aria-label="Perfil de Arthur">A</span>
+      </header>
+
+      <!-- ===== Conteúdo principal ===== -->
+      <main class="mx-auto w-full max-w-6xl flex-1 px-4 pb-28 pt-6 sm:px-6 md:pb-10 lg:px-8 lg:pt-8">
+
+        <!-- Saudação -->
+        <section class="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h1 class="text-2xl font-bold sm:text-3xl">Olá, Arthur</h1>
+            <p class="mt-1 text-sm text-muted">Resumo de outubro de 2026</p>
+          </div>
+          <a href="#" class="btn-primary w-full sm:w-auto">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            Nova transação
+          </a>
+        </section>
+
+        <!-- Cartões de resumo -->
+        <section class="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-3" aria-label="Resumo do mês">
+          <article class="card relative overflow-hidden bg-brand sm:col-span-1">
+            <p class="text-sm text-blue-100">Saldo atual</p>
+            <p class="mt-2 text-2xl font-bold lg:text-3xl">R$ 5.000,00</p>
+            <p class="mt-3 text-xs text-blue-100">+ R$ 1.500,00 em relação a setembro</p>
+            <svg class="card-deco" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v12H3zM3 7l3-3h12l3 3M16 13h2"/></svg>
+          </article>
+
+          <article class="card">
+            <p class="flex items-center gap-2 text-sm text-muted">
+              <span class="badge bg-income/15 text-income">
+                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+              Receitas
+            </p>
+            <p class="mt-2 text-2xl font-bold text-income lg:text-3xl">R$ 3.500,00</p>
+            <p class="mt-3 text-xs text-muted">1 entrada no mês</p>
+          </article>
+
+          <article class="card">
+            <p class="flex items-center gap-2 text-sm text-muted">
+              <span class="badge bg-expense/15 text-expense">
+                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 9v8H9"/></svg>
+              </span>
+              Despesas
+            </p>
+            <p class="mt-2 text-2xl font-bold text-expense lg:text-3xl">R$ 2.000,00</p>
+            <p class="mt-3 text-xs text-muted">3 saídas no mês</p>
+          </article>
+        </section>
+
+        <!-- Gastos por categoria + Metas -->
+        <section class="mb-6 grid grid-cols-1 gap-4 lg:grid-cols-3">
+          <article class="card lg:col-span-2">
+            <div class="mb-5 flex items-center justify-between">
+              <h2 class="card-title">Gastos por categoria</h2>
+              <span class="text-xs text-muted">Outubro</span>
+            </div>
+
+            <ul class="space-y-5">
+              <li>
+                <div class="mb-2 flex items-center justify-between text-sm">
+                  <span class="flex items-center gap-2"><span class="dot bg-brand"></span>Moradia</span>
+                  <span class="text-muted"><strong class="font-semibold text-neutral-100">R$ 1.200,00</strong> · 60%</span>
+                </div>
+                <div class="progress"><span class="progress__bar bar-60 bg-brand"></span></div>
+              </li>
+              <li>
+                <div class="mb-2 flex items-center justify-between text-sm">
+                  <span class="flex items-center gap-2"><span class="dot bg-brand-light"></span>Alimentação</span>
+                  <span class="text-muted"><strong class="font-semibold text-neutral-100">R$ 500,00</strong> · 25%</span>
+                </div>
+                <div class="progress"><span class="progress__bar bar-25 bg-brand-light"></span></div>
+              </li>
+              <li>
+                <div class="mb-2 flex items-center justify-between text-sm">
+                  <span class="flex items-center gap-2"><span class="dot bg-sky-300"></span>Transporte</span>
+                  <span class="text-muted"><strong class="font-semibold text-neutral-100">R$ 300,00</strong> · 15%</span>
+                </div>
+                <div class="progress"><span class="progress__bar bar-15 bg-sky-300"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="mb-5 flex items-center justify-between">
+              <h2 class="card-title">Metas</h2>
+              <a href="#" class="text-sm text-brand-light hover:underline">Ver metas</a>
+            </div>
+            <ul class="space-y-5">
+              <li>
+                <div class="mb-2 flex items-center justify-between text-sm">
+                  <span>Reserva de emergência</span>
+                  <span class="text-income">70%</span>
+                </div>
+                <div class="progress"><span class="progress__bar bar-70 bg-income"></span></div>
+                <p class="mt-1 text-xs text-muted">R$ 7.000 de R$ 10.000</p>
+              </li>
+              <li>
+                <div class="mb-2 flex items-center justify-between text-sm">
+                  <span>Viagem de férias</span>
+                  <span class="text-income">35%</span>
+                </div>
+                <div class="progress"><span class="progress__bar bar-35 bg-income"></span></div>
+                <p class="mt-1 text-xs text-muted">R$ 2.100 de R$ 6.000</p>
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Últimas transações -->
+        <section class="card" aria-labelledby="titulo-transacoes">
+          <div class="mb-3 flex items-center justify-between">
+            <h2 id="titulo-transacoes" class="card-title">Últimas transações</h2>
+            <a href="#" class="text-sm text-brand-light hover:underline">Ver todas</a>
+          </div>
+
+          <table class="w-full text-left text-sm">
+            <thead class="text-xs uppercase tracking-wide text-muted">
+              <tr class="border-b border-line">
+                <th scope="col" class="py-3 font-medium">Descrição</th>
+                <th scope="col" class="hidden py-3 font-medium sm:table-cell">Categoria</th>
+                <th scope="col" class="hidden py-3 font-medium sm:table-cell">Data</th>
+                <th scope="col" class="py-3 text-right font-medium">Valor</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-line">
+              <tr>
+                <td class="py-3">
+                  <span class="font-medium">Salário</span>
+                  <span class="block text-xs text-muted sm:hidden">Renda · 05/10</span>
+                </td>
+                <td class="hidden py-3 sm:table-cell"><span class="tag">Renda</span></td>
+                <td class="hidden py-3 text-muted sm:table-cell">05/10</td>
+                <td class="py-3 text-right font-semibold whitespace-nowrap text-income">+ R$ 3.500,00</td>
+              </tr>
+              <tr>
+                <td class="py-3">
+                  <span class="font-medium">Aluguel</span>
+                  <span class="block text-xs text-muted sm:hidden">Moradia · 06/10</span>
+                </td>
+                <td class="hidden py-3 sm:table-cell"><span class="tag">Moradia</span></td>
+                <td class="hidden py-3 text-muted sm:table-cell">06/10</td>
+                <td class="py-3 text-right font-semibold whitespace-nowrap text-expense">− R$ 1.200,00</td>
+              </tr>
+              <tr>
+                <td class="py-3">
+                  <span class="font-medium">Mercado</span>
+                  <span class="block text-xs text-muted sm:hidden">Alimentação · 08/10</span>
+                </td>
+                <td class="hidden py-3 sm:table-cell"><span class="tag">Alimentação</span></td>
+                <td class="hidden py-3 text-muted sm:table-cell">08/10</td>
+                <td class="py-3 text-right font-semibold whitespace-nowrap text-expense">− R$ 500,00</td>
+              </tr>
+              <tr>
+                <td class="py-3">
+                  <span class="font-medium">Combustível</span>
+                  <span class="block text-xs text-muted sm:hidden">Transporte · 10/10</span>
+                </td>
+                <td class="hidden py-3 sm:table-cell"><span class="tag">Transporte</span></td>
+                <td class="hidden py-3 text-muted sm:table-cell">10/10</td>
+                <td class="py-3 text-right font-semibold whitespace-nowrap text-expense">− R$ 300,00</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <footer class="mt-8 text-center text-xs text-muted">© 2026 MoneyNote · Projeto Fintech FIAP</footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- ===== Menu inferior (celular) ===== -->
+  <nav class="fixed inset-x-0 bottom-0 z-20 grid grid-cols-4 border-t border-line bg-panel/95 backdrop-blur md:hidden" aria-label="Menu principal (celular)">
+    <a href="#" class="bottom-link bottom-link--active" aria-current="page">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>
+      Início
+    </a>
+    <a href="#" class="bottom-link">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h13l-3-3M17 17H4l3 3"/></svg>
+      Transações
+    </a>
+    <a href="#" class="bottom-link">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+      Metas
+    </a>
+    <a href="#" class="bottom-link">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg>
+      Investir
+    </a>
+  </nav>
+
+</body>
+</html>

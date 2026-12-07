@@ -1,0 +1,14 @@
+{
+  "name": "moneynote-fintech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MoneyNote - tela de Visão geral (dashboard) do projeto Fintech FIAP, feita com HTML, CSS e Tailwind CSS.",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/tailwind.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

@@ -1,0 +1,131 @@
+/* =========================================================
+   MoneyNote - estilos próprios (identidade visual)
+   O layout é feito com classes do Tailwind (css/tailwind.css);
+   aqui ficam os componentes reutilizáveis da marca.
+   ========================================================= */
+
+/* Tudo dentro da camada "components" do Tailwind: assim as classes utilitárias
+   (bg-brand, w-full, etc.) continuam podendo sobrescrever estes estilos. */
+@layer components {
+
+:root {
+  --mn-brand: #2563b8;
+  --mn-brand-hover: #1d4f94;
+  --mn-brand-light: #5b9be0;
+  --mn-brand-soft: #1b2a3d;
+  --mn-panel: #1a1a1a;
+  --mn-line: #2c2c2c;
+  --mn-muted: #a3a3a3;
+  --mn-radius: 14px;
+}
+
+/* Ícones SVG em linha */
+.icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icon--sm { width: 14px; height: 14px; }
+
+/* Cartões */
+.card {
+  background-color: var(--mn-panel);
+  border: 1px solid var(--mn-line);
+  border-radius: var(--mn-radius);
+  padding: 1.25rem;
+}
+.card.bg-brand { border-color: var(--mn-brand); }
+.card-title { font-size: 1rem; font-weight: 600; }
+.card-deco {
+  position: absolute;
+  right: -10px;
+  bottom: -14px;
+  width: 96px;
+  height: 96px;
+  fill: none;
+  stroke: rgba(255, 255, 255, .15);
+  stroke-width: 1.5;
+}
+
+/* Botão principal */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .75rem 1.25rem;
+  border-radius: 10px;
+  background-color: var(--mn-brand);
+  color: #fff;
+  font-weight: 600;
+  transition: background-color .2s;
+}
+.btn-primary:hover { background-color: var(--mn-brand-hover); }
+
+/* Menu lateral */
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .7rem .75rem;
+  border-radius: 10px;
+  color: #d4d4d4;
+  font-size: .95rem;
+  transition: background-color .2s, color .2s;
+}
+.nav-link:hover { background-color: #232323; color: #fff; }
+.nav-link--active,
+.nav-link--active:hover { background-color: var(--mn-brand-soft); color: var(--mn-brand-light); }
+
+/* Menu inferior (celular) */
+.bottom-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 0 12px;
+  font-size: 11px;
+  color: var(--mn-muted);
+}
+.bottom-link--active { color: var(--mn-brand-light); }
+
+/* Selos, marcadores e etiquetas */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+}
+.dot { width: 10px; height: 10px; border-radius: 999px; display: inline-block; }
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background-color: #242424;
+  border: 1px solid var(--mn-line);
+  font-size: 12px;
+  color: #d4d4d4;
+}
+
+/* Barras de progresso */
+.progress {
+  height: 8px;
+  border-radius: 999px;
+  background-color: #262626;
+  overflow: hidden;
+}
+.progress__bar { display: block; height: 100%; border-radius: 999px; }
+.bar-15 { width: 15%; }
+.bar-25 { width: 25%; }
+.bar-35 { width: 35%; }
+.bar-60 { width: 60%; }
+.bar-70 { width: 70%; }
+
+}
