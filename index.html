@@ -6,6 +6,9 @@
   <meta name="description" content="MoneyNote - visão geral das suas finanças: saldo, receitas, despesas, gastos por categoria e metas.">
   <title>MoneyNote | Visão geral</title>
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <!-- Reserva: cópia dos mesmos CSS no GitHub (usada só se a pasta css não estiver junto do index.html) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ArthurHirotani/Projeto-Fintech-Fiap@3d6de18cdd2de14a3c0f12fdbf9bd7b519b8a44e/css/tailwind.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ArthurHirotani/Projeto-Fintech-Fiap@3d6de18cdd2de14a3c0f12fdbf9bd7b519b8a44e/css/style.css">
   <!-- Tailwind CSS compilado localmente (funciona sem internet) -->
   <link rel="stylesheet" href="css/tailwind.css">
   <!-- Estilos próprios do MoneyNote -->
@@ -18,7 +21,7 @@
     <!-- ===== Menu lateral (tablet/desktop) ===== -->
     <aside class="sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-line bg-panel px-4 py-6 md:flex">
       <a href="#" class="mb-8 flex items-center gap-2 px-2">
-        <img src="img/logo.svg" alt="" width="32" height="32" class="h-8 w-8">
+        <svg viewBox="0 0 32 32" width="32" height="32" class="h-8 w-8" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2563b8"/><path d="M8 22V10l8 7 8-7v12" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span class="text-xl font-bold text-brand-light">MoneyNote</span>
       </a>
 
@@ -52,7 +55,7 @@
       <!-- ===== Cabeçalho (celular) ===== -->
       <header class="sticky top-0 z-20 flex items-center justify-between border-b border-line bg-panel/95 px-4 py-3 backdrop-blur md:hidden">
         <a href="#" class="flex items-center gap-2">
-          <img src="img/logo.svg" alt="" width="28" height="28" class="h-7 w-7">
+          <svg viewBox="0 0 32 32" width="28" height="28" class="h-7 w-7" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2563b8"/><path d="M8 22V10l8 7 8-7v12" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span class="text-lg font-bold text-brand-light">MoneyNote</span>
         </a>
         <span class="flex h-9 w-9 items-center justify-center rounded-full bg-brand text-sm font-semibold" aria-label="Perfil de Arthur">A</span>
