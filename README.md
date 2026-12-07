@@ -5,7 +5,7 @@ Recriada a partir do protótipo da Fase 2 com **HTML**, **CSS** e **Tailwind CSS
 
 ## Como abrir
 
-Basta abrir o arquivo `index.html` no navegador (duplo clique).
+**Extraia o ZIP primeiro** (botão direito > Extrair tudo) e abra o arquivo `index.html` da pasta extraída no navegador (duplo clique). Abrir direto de dentro do ZIP não carrega a pasta `css`.
 O Tailwind já está compilado em `css/tailwind.css`, então a página funciona **sem internet** e sem instalar nada.
 
 ## Estrutura
